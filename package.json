@@ -1,0 +1,41 @@
+{
+	"name": "scheduleme-mock-ap",
+	"module": "index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "NODE_ENV=development bun run --watch index.ts"
+	},
+	"devDependencies": {
+		"@types/bun": "latest",
+		"@vitejs/plugin-vue": "^6.0.1",
+		"vite": "^7.1.2"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"dependencies": {
+		"@types/aes-js": "^3.1.4",
+		"@types/bcrypt": "^6.0.0",
+		"@types/better-sqlite3": "^7.6.13",
+		"@types/cors": "^2.8.19",
+		"@types/express": "^5.0.3",
+		"@types/morgan": "^1.9.10",
+		"@types/multer": "^2.0.0",
+		"@types/nodemailer": "^7.0.0",
+		"aes-js": "^3.1.2",
+		"bcrypt": "^6.0.0",
+		"better-sqlite3": "^12.2.0",
+		"cors": "^2.8.5",
+		"express": "^5.1.0",
+		"helmet": "^8.1.0",
+		"jose": "^6.0.12",
+		"morgan": "^1.10.1",
+		"multer": "^2.0.2",
+		"nodemailer": "^7.0.5",
+		"pinia": "^3.0.3",
+		"redis": "^5.8.1",
+		"vue": "^3.5.18",
+		"vue-router": "^4.5.1"
+	}
+}
